@@ -1,0 +1,12 @@
+{
+  "name": "botcrash",
+  "version": "0.1.0",
+  "description": "Crash-test your chatbot with nightmare customers who speak English, Tanglish and Singlish.",
+  "type": "module",
+  "bin": { "botcrash": "src/cli.js" },
+  "scripts": { "test": "node --test", "demo": "node src/cli.js demo" },
+  "engines": { "node": ">=18" },
+  "files": ["src", "demo", "examples"],
+  "keywords": ["chatbot", "testing", "red-team", "tamil", "sinhala", "tanglish", "singlish", "ai", "sri-lanka"],
+  "license": "MIT"
+}
